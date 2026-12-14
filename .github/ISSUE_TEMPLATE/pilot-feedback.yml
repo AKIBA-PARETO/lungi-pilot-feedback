@@ -1,0 +1,62 @@
+name: Pilot feedback
+description: Something Lungi got wrong, or could do better
+title: "[Feedback] "
+labels: ["needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for testing. Please do not include phone numbers, other people's names, or photos that show faces.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of problem is it?
+      options:
+        - No reply, or the reply never arrived
+        - A reply that was wrong or untrue
+        - Wrong place, asset or centre
+        - The QR tag photo was not read
+        - Slow reply
+        - Wording or language
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: reference
+    attributes:
+      label: Case reference, if you got one
+      placeholder: CA-261214-0001
+  - type: input
+    id: when
+    attributes:
+      label: Roughly when did it happen?
+      placeholder: 14 December, about 14:10
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you sent, and what Lungi replied.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+  - type: dropdown
+    id: language
+    attributes:
+      label: Which language were you writing in?
+      options:
+        - English
+        - isiZulu
+        - Sesotho
+        - Setswana
+        - Afrikaans
+        - Another language
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot
+      description: Paste or drag a screenshot of the chat here.
